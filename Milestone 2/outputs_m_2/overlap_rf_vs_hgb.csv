@@ -1,0 +1,5 @@
+,jumlah_fraud
+Terdeteksi keduanya,75
+Hanya Random Forest (M1),0
+Hanya HistGradientBoosting (tuned),13
+Terlewat keduanya,10

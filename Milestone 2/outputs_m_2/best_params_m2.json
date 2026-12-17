@@ -1,0 +1,15 @@
+{
+  "Gaussian NB": {
+    "clf__var_smoothing": 0.001
+  },
+  "Linear SVM": {
+    "clf__C": 10
+  },
+  "HistGradientBoosting": {
+    "clf__min_samples_leaf": 20,
+    "clf__max_leaf_nodes": 15,
+    "clf__max_iter": 200,
+    "clf__learning_rate": 0.2,
+    "clf__l2_regularization": 10.0
+  }
+}
