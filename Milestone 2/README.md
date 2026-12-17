@@ -85,7 +85,7 @@ Sumber: `outputs/comparison_cv_all.csv`.
 | Gaussian NB (default) | M2 | 0,082 | 0,963 | 0,059 | 0,847 | 0,110 | 0,220 | 83 | 1329 | 15 |
 | Baseline Dummy (prior) | M1 | 0,002 | 0,500 | 0,000 | 0,000 | 0,000 | 0,000 | 0 | 0 | 98 |
 
-Sumber: `outputs/comparison_test_all.csv`.
+Sumber: `outputs_m_2/comparison_test_all.csv`.
 
 ![Kurva precision-recall pada data uji](outputs/fig_m2_pr_curve.png)
 
